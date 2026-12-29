@@ -1,0 +1,18 @@
+
+description,category
+"There is a large pothole on the road",POTHOLE
+"The road has many holes and damaged pavement",POTHOLE
+"Vehicles are struggling because of a broken road",POTHOLE
+"A deep pothole is causing traffic problems",POTHOLE
+"Garbage is scattered on the roadside",GARBAGE
+"The dustbin is overflowing with waste",GARBAGE
+"People have dumped rubbish near the park",GARBAGE
+"Uncollected garbage is creating a bad smell",GARBAGE
+"Water is leaking from the main pipeline",WATER_LEAKAGE
+"There is a burst water pipe on the street",WATER_LEAKAGE
+"Clean water is flowing continuously from a broken pipe",WATER_LEAKAGE
+"Water is flooding the road due to pipeline damage",WATER_LEAKAGE
+"The street light is not working",STREETLIGHT
+"Street lights are not turning on at night",STREETLIGHT
+"The road is dark because the lamp post is broken",STREETLIGHT
+"Several streetlights have stopped working",STREETLIGHT

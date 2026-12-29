@@ -1,0 +1,30 @@
+﻿# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# Java / Maven
+backend/target/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Uploaded files
+uploads/
+
+# IDE and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Accidental nested backend folder
+backend/backend/

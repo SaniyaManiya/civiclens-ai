@@ -1,0 +1,201 @@
+description,category
+There is a large pothole on the road,POTHOLE
+The road has many holes and damaged pavement,POTHOLE
+Vehicles are struggling because of a broken road,POTHOLE
+A deep pothole is causing traffic problems,POTHOLE
+Garbage is scattered on the roadside,GARBAGE
+The dustbin is overflowing with waste,GARBAGE
+People have dumped rubbish near the park,GARBAGE
+Uncollected garbage is creating a bad smell,GARBAGE
+Water is leaking from the main pipeline,WATER_LEAKAGE
+There is a burst water pipe on the street,WATER_LEAKAGE
+Clean water is flowing continuously from a broken pipe,WATER_LEAKAGE
+Water is flooding the road due to pipeline damage,WATER_LEAKAGE
+The street light is not working,STREETLIGHT
+Street lights are not turning on at night,STREETLIGHT
+The road is dark because the lamp post is broken,STREETLIGHT
+Several streetlights have stopped working,STREETLIGHT
+Residents reported a deep pothole near the main road.,POTHOLE
+Residents reported several potholes along the street.,POTHOLE
+Residents reported a damaged road surface near the junction.,POTHOLE
+Residents reported a large hole in the middle of the road.,POTHOLE
+Residents reported broken pavement creating danger for drivers.,POTHOLE
+Residents reported uneven road surfaces causing vehicle problems.,POTHOLE
+Residents reported a damaged section of road near the market.,POTHOLE
+Residents reported multiple holes forming after heavy rainfall.,POTHOLE
+Residents reported a dangerous road crack near the crossing.,POTHOLE
+Residents reported a sunken patch of road affecting traffic.,POTHOLE
+There is a problem with a deep pothole near the main road.,POTHOLE
+There is a problem with several potholes along the street.,POTHOLE
+There is a problem with a damaged road surface near the junction.,POTHOLE
+There is a problem with a large hole in the middle of the road.,POTHOLE
+There is a problem with broken pavement creating danger for drivers.,POTHOLE
+There is a problem with uneven road surfaces causing vehicle problems.,POTHOLE
+There is a problem with a damaged section of road near the market.,POTHOLE
+There is a problem with multiple holes forming after heavy rainfall.,POTHOLE
+There is a problem with a dangerous road crack near the crossing.,POTHOLE
+There is a problem with a sunken patch of road affecting traffic.,POTHOLE
+People are facing difficulties because of a deep pothole near the main road.,POTHOLE
+People are facing difficulties because of several potholes along the street.,POTHOLE
+People are facing difficulties because of a damaged road surface near the junction.,POTHOLE
+People are facing difficulties because of a large hole in the middle of the road.,POTHOLE
+People are facing difficulties because of broken pavement creating danger for drivers.,POTHOLE
+People are facing difficulties because of uneven road surfaces causing vehicle problems.,POTHOLE
+People are facing difficulties because of a damaged section of road near the market.,POTHOLE
+People are facing difficulties because of multiple holes forming after heavy rainfall.,POTHOLE
+People are facing difficulties because of a dangerous road crack near the crossing.,POTHOLE
+People are facing difficulties because of a sunken patch of road affecting traffic.,POTHOLE
+A civic complaint has been raised about a deep pothole near the main road.,POTHOLE
+A civic complaint has been raised about several potholes along the street.,POTHOLE
+A civic complaint has been raised about a damaged road surface near the junction.,POTHOLE
+A civic complaint has been raised about a large hole in the middle of the road.,POTHOLE
+A civic complaint has been raised about broken pavement creating danger for drivers.,POTHOLE
+A civic complaint has been raised about uneven road surfaces causing vehicle problems.,POTHOLE
+A civic complaint has been raised about a damaged section of road near the market.,POTHOLE
+A civic complaint has been raised about multiple holes forming after heavy rainfall.,POTHOLE
+A civic complaint has been raised about a dangerous road crack near the crossing.,POTHOLE
+A civic complaint has been raised about a sunken patch of road affecting traffic.,POTHOLE
+The local area is affected by a deep pothole near the main road.,POTHOLE
+The local area is affected by several potholes along the street.,POTHOLE
+The local area is affected by a damaged road surface near the junction.,POTHOLE
+The local area is affected by a large hole in the middle of the road.,POTHOLE
+The local area is affected by broken pavement creating danger for drivers.,POTHOLE
+The local area is affected by uneven road surfaces causing vehicle problems.,POTHOLE
+Residents reported overflowing garbage bins near the road.,GARBAGE
+Residents reported waste scattered around the public park.,GARBAGE
+Residents reported uncollected rubbish outside residential buildings.,GARBAGE
+Residents reported a pile of garbage near the market.,GARBAGE
+Residents reported plastic waste dumped on the roadside.,GARBAGE
+Residents reported a dirty public area covered with litter.,GARBAGE
+Residents reported household waste left near the street.,GARBAGE
+Residents reported garbage creating an unpleasant smell.,GARBAGE
+Residents reported waste overflowing from a community dustbin.,GARBAGE
+Residents reported rubbish dumped near a drainage area.,GARBAGE
+There is a problem with overflowing garbage bins near the road.,GARBAGE
+There is a problem with waste scattered around the public park.,GARBAGE
+There is a problem with uncollected rubbish outside residential buildings.,GARBAGE
+There is a problem with a pile of garbage near the market.,GARBAGE
+There is a problem with plastic waste dumped on the roadside.,GARBAGE
+There is a problem with a dirty public area covered with litter.,GARBAGE
+There is a problem with household waste left near the street.,GARBAGE
+There is a problem with garbage creating an unpleasant smell.,GARBAGE
+There is a problem with waste overflowing from a community dustbin.,GARBAGE
+There is a problem with rubbish dumped near a drainage area.,GARBAGE
+People are facing difficulties because of overflowing garbage bins near the road.,GARBAGE
+People are facing difficulties because of waste scattered around the public park.,GARBAGE
+People are facing difficulties because of uncollected rubbish outside residential buildings.,GARBAGE
+People are facing difficulties because of a pile of garbage near the market.,GARBAGE
+People are facing difficulties because of plastic waste dumped on the roadside.,GARBAGE
+People are facing difficulties because of a dirty public area covered with litter.,GARBAGE
+People are facing difficulties because of household waste left near the street.,GARBAGE
+People are facing difficulties because of garbage creating an unpleasant smell.,GARBAGE
+People are facing difficulties because of waste overflowing from a community dustbin.,GARBAGE
+People are facing difficulties because of rubbish dumped near a drainage area.,GARBAGE
+A civic complaint has been raised about overflowing garbage bins near the road.,GARBAGE
+A civic complaint has been raised about waste scattered around the public park.,GARBAGE
+A civic complaint has been raised about uncollected rubbish outside residential buildings.,GARBAGE
+A civic complaint has been raised about a pile of garbage near the market.,GARBAGE
+A civic complaint has been raised about plastic waste dumped on the roadside.,GARBAGE
+A civic complaint has been raised about a dirty public area covered with litter.,GARBAGE
+A civic complaint has been raised about household waste left near the street.,GARBAGE
+A civic complaint has been raised about garbage creating an unpleasant smell.,GARBAGE
+A civic complaint has been raised about waste overflowing from a community dustbin.,GARBAGE
+A civic complaint has been raised about rubbish dumped near a drainage area.,GARBAGE
+The local area is affected by overflowing garbage bins near the road.,GARBAGE
+The local area is affected by waste scattered around the public park.,GARBAGE
+The local area is affected by uncollected rubbish outside residential buildings.,GARBAGE
+The local area is affected by a pile of garbage near the market.,GARBAGE
+The local area is affected by plastic waste dumped on the roadside.,GARBAGE
+The local area is affected by a dirty public area covered with litter.,GARBAGE
+Residents reported water leaking from an underground pipeline.,WATER_LEAKAGE
+Residents reported a broken water pipe near the road.,WATER_LEAKAGE
+Residents reported continuous water leakage near residential buildings.,WATER_LEAKAGE
+Residents reported a damaged pipeline flooding the street.,WATER_LEAKAGE
+Residents reported water escaping from a leaking connection.,WATER_LEAKAGE
+Residents reported a burst water main near the market.,WATER_LEAKAGE
+Residents reported clean water flowing from a broken pipe.,WATER_LEAKAGE
+Residents reported water collecting because of pipeline leakage.,WATER_LEAKAGE
+Residents reported a leaking public water supply connection.,WATER_LEAKAGE
+Residents reported water flooding the footpath from a damaged pipe.,WATER_LEAKAGE
+There is a problem with water leaking from an underground pipeline.,WATER_LEAKAGE
+There is a problem with a broken water pipe near the road.,WATER_LEAKAGE
+There is a problem with continuous water leakage near residential buildings.,WATER_LEAKAGE
+There is a problem with a damaged pipeline flooding the street.,WATER_LEAKAGE
+There is a problem with water escaping from a leaking connection.,WATER_LEAKAGE
+There is a problem with a burst water main near the market.,WATER_LEAKAGE
+There is a problem with clean water flowing from a broken pipe.,WATER_LEAKAGE
+There is a problem with water collecting because of pipeline leakage.,WATER_LEAKAGE
+There is a problem with a leaking public water supply connection.,WATER_LEAKAGE
+There is a problem with water flooding the footpath from a damaged pipe.,WATER_LEAKAGE
+People are facing difficulties because of water leaking from an underground pipeline.,WATER_LEAKAGE
+People are facing difficulties because of a broken water pipe near the road.,WATER_LEAKAGE
+People are facing difficulties because of continuous water leakage near residential buildings.,WATER_LEAKAGE
+People are facing difficulties because of a damaged pipeline flooding the street.,WATER_LEAKAGE
+People are facing difficulties because of water escaping from a leaking connection.,WATER_LEAKAGE
+People are facing difficulties because of a burst water main near the market.,WATER_LEAKAGE
+People are facing difficulties because of clean water flowing from a broken pipe.,WATER_LEAKAGE
+People are facing difficulties because of water collecting because of pipeline leakage.,WATER_LEAKAGE
+People are facing difficulties because of a leaking public water supply connection.,WATER_LEAKAGE
+People are facing difficulties because of water flooding the footpath from a damaged pipe.,WATER_LEAKAGE
+A civic complaint has been raised about water leaking from an underground pipeline.,WATER_LEAKAGE
+A civic complaint has been raised about a broken water pipe near the road.,WATER_LEAKAGE
+A civic complaint has been raised about continuous water leakage near residential buildings.,WATER_LEAKAGE
+A civic complaint has been raised about a damaged pipeline flooding the street.,WATER_LEAKAGE
+A civic complaint has been raised about water escaping from a leaking connection.,WATER_LEAKAGE
+A civic complaint has been raised about a burst water main near the market.,WATER_LEAKAGE
+A civic complaint has been raised about clean water flowing from a broken pipe.,WATER_LEAKAGE
+A civic complaint has been raised about water collecting because of pipeline leakage.,WATER_LEAKAGE
+A civic complaint has been raised about a leaking public water supply connection.,WATER_LEAKAGE
+A civic complaint has been raised about water flooding the footpath from a damaged pipe.,WATER_LEAKAGE
+The local area is affected by water leaking from an underground pipeline.,WATER_LEAKAGE
+The local area is affected by a broken water pipe near the road.,WATER_LEAKAGE
+The local area is affected by continuous water leakage near residential buildings.,WATER_LEAKAGE
+The local area is affected by a damaged pipeline flooding the street.,WATER_LEAKAGE
+The local area is affected by water escaping from a leaking connection.,WATER_LEAKAGE
+The local area is affected by a burst water main near the market.,WATER_LEAKAGE
+Residents reported a streetlight not working near the crossing.,STREETLIGHT
+Residents reported several lamps not turning on after sunset.,STREETLIGHT
+Residents reported a broken streetlight near residential buildings.,STREETLIGHT
+Residents reported a dark road due to failed street lighting.,STREETLIGHT
+Residents reported a damaged lamp post along the footpath.,STREETLIGHT
+Residents reported streetlights remaining switched off at night.,STREETLIGHT
+Residents reported poor lighting near the public park.,STREETLIGHT
+Residents reported a faulty street lamp near the market.,STREETLIGHT
+Residents reported multiple lights failing along the road.,STREETLIGHT
+Residents reported a dark street because of a lighting problem.,STREETLIGHT
+There is a problem with a streetlight not working near the crossing.,STREETLIGHT
+There is a problem with several lamps not turning on after sunset.,STREETLIGHT
+There is a problem with a broken streetlight near residential buildings.,STREETLIGHT
+There is a problem with a dark road due to failed street lighting.,STREETLIGHT
+There is a problem with a damaged lamp post along the footpath.,STREETLIGHT
+There is a problem with streetlights remaining switched off at night.,STREETLIGHT
+There is a problem with poor lighting near the public park.,STREETLIGHT
+There is a problem with a faulty street lamp near the market.,STREETLIGHT
+There is a problem with multiple lights failing along the road.,STREETLIGHT
+There is a problem with a dark street because of a lighting problem.,STREETLIGHT
+People are facing difficulties because of a streetlight not working near the crossing.,STREETLIGHT
+People are facing difficulties because of several lamps not turning on after sunset.,STREETLIGHT
+People are facing difficulties because of a broken streetlight near residential buildings.,STREETLIGHT
+People are facing difficulties because of a dark road due to failed street lighting.,STREETLIGHT
+People are facing difficulties because of a damaged lamp post along the footpath.,STREETLIGHT
+People are facing difficulties because of streetlights remaining switched off at night.,STREETLIGHT
+People are facing difficulties because of poor lighting near the public park.,STREETLIGHT
+People are facing difficulties because of a faulty street lamp near the market.,STREETLIGHT
+People are facing difficulties because of multiple lights failing along the road.,STREETLIGHT
+People are facing difficulties because of a dark street because of a lighting problem.,STREETLIGHT
+A civic complaint has been raised about a streetlight not working near the crossing.,STREETLIGHT
+A civic complaint has been raised about several lamps not turning on after sunset.,STREETLIGHT
+A civic complaint has been raised about a broken streetlight near residential buildings.,STREETLIGHT
+A civic complaint has been raised about a dark road due to failed street lighting.,STREETLIGHT
+A civic complaint has been raised about a damaged lamp post along the footpath.,STREETLIGHT
+A civic complaint has been raised about streetlights remaining switched off at night.,STREETLIGHT
+A civic complaint has been raised about poor lighting near the public park.,STREETLIGHT
+A civic complaint has been raised about a faulty street lamp near the market.,STREETLIGHT
+A civic complaint has been raised about multiple lights failing along the road.,STREETLIGHT
+A civic complaint has been raised about a dark street because of a lighting problem.,STREETLIGHT
+The local area is affected by a streetlight not working near the crossing.,STREETLIGHT
+The local area is affected by several lamps not turning on after sunset.,STREETLIGHT
+The local area is affected by a broken streetlight near residential buildings.,STREETLIGHT
+The local area is affected by a dark road due to failed street lighting.,STREETLIGHT
+The local area is affected by a damaged lamp post along the footpath.,STREETLIGHT
+The local area is affected by streetlights remaining switched off at night.,STREETLIGHT
